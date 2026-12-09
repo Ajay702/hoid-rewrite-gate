@@ -1,0 +1,8 @@
+{
+  "k": 2,
+  "floorUlp": 2,
+  "growthSlope": 0.2,
+  "growthFactor": 4,
+  "fuzzEps": 0.05,
+  "tau": 0.01
+}
